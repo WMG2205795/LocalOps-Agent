@@ -1,5 +1,5 @@
 # LocalOps Agent
-Windows 笔记本的本地小模型运维助手。第一项交付为只读设备快照。
+Windows 笔记本的本地小模型运维助手。第一项交付为MVP Agent, 即可以使用自然语言通过LLM进行系统快照查询的最简单Agent。
 
 ## 本机运行
 在项目根目录执行 PowerShell 命令。当前复用已安装 psutil 的 Miniconda，其他环境可用 requirements.txt 安装依赖。
