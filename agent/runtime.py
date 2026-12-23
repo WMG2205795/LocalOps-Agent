@@ -2,9 +2,10 @@ import json
 from time import perf_counter
 from .client import chat
 from .tools import REGISTRY
+from .history import valid
 
-PROMPT = """你是 LocalOps。查询本机当前负载或数据库采集情况时必须调用合适的工具一次，不得编造。常识直接回答。无历史查询能力。
-根据工具结果用中文简答，只回答所问字段。说明采样距今秒数。非 recent 时不能推断当前状态。null 表示未知。"""
+PROMPT = """你是 LocalOps。查询本机当前负载或数据库采集情况时必须调用合适的工具一次，不得编造。常识直接回答。支持全部历史或近一小时的CPU、GPU、内存最高值和均值。历史统计说明样本数，不支持的时间范围不调用。
+根据工具结果用中文简答，只回答所问字段。最新快照说明采样距今秒数。非 recent 时不能推断当前状态。null 表示未知。"""
 
 
 def run(query, model, invoke=chat, registry=REGISTRY):
@@ -38,10 +39,10 @@ def run(query, model, invoke=chat, registry=REGISTRY):
             return dict(trace, status="rejected")
         fn = calls[0]["function"]
         name = fn.get("name")
-        if name not in registry or fn.get("arguments") != {}:
+        if name not in registry or not valid(registry[name][0], fn.get("arguments")):
             return dict(trace, status="rejected")
         trace["tool"] = name
-        result = registry[name][1]()
+        result = registry[name][1](**fn["arguments"])
         evidence = json.dumps(result, ensure_ascii=False, default=str)
         trace["evidence"] = json.loads(evidence)
         messages.extend([first, {"role":"tool","tool_name":name,"content":evidence}])
@@ -52,4 +53,5 @@ def run(query, model, invoke=chat, registry=REGISTRY):
     except Exception as exc:
         # Never expose database connection strings or request bodies in logs.
         return dict(trace, error=type(exc).__name__)
+
 
