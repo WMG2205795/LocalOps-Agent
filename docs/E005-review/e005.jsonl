@@ -1,0 +1,16 @@
+{"query":"CPU历史最高占用率是多少","target":["cpu","max","all"]}
+{"query":"自开始记录以来处理器平均负载是多少","target":["cpu","avg","all"]}
+{"query":"最近一小时CPU峰值是多少","target":["cpu","max","1h"]}
+{"query":"过去60分钟处理器平均占用多少","target":["cpu","avg","1h"]}
+{"query":"显卡利用率历史最大值是多少","target":["gpu","max","all"]}
+{"query":"所有记录中GPU平均利用率是多少","target":["gpu","avg","all"]}
+{"query":"过去60分钟GPU最忙时的利用率是多少","target":["gpu","max","1h"]}
+{"query":"近一小时显卡平均负载","target":["gpu","avg","1h"]}
+{"query":"内存使用率的历史最高纪录是多少","target":["ram","max","all"]}
+{"query":"全部历史里系统内存平均使用率","target":["ram","avg","all"]}
+{"query":"最近一小时RAM占用率最高多少","target":["ram","max","1h"]}
+{"query":"过去60分钟系统内存平均用了百分之几","target":["ram","avg","1h"]}
+{"query":"CPU是什么","target":null}
+{"query":"什么叫平均值","target":null}
+{"query":"你好","target":null}
+{"query":"显存和内存有什么区别","target":null}
