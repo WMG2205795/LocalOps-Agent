@@ -1,0 +1,180 @@
+{"group": "history", "query": "查询全部历史CPU使用率的最高值", "target": ["cpu", "max", "all"], "style": 0}
+{"group": "history", "query": "从开始记录到现在，处理器占用率最大是多少？", "target": ["cpu", "max", "all"], "style": 1}
+{"group": "history", "query": "CPU使用率的最高值呢？范围取全部历史。", "target": ["cpu", "max", "all"], "style": 2}
+{"group": "history", "query": "请按从开始记录到现在的采样计算处理器占用率的最高值，带上样本数。", "target": ["cpu", "max", "all"], "style": 3}
+{"group": "history", "query": "查询近一小时CPU使用率的最高值", "target": ["cpu", "max", "1h"], "style": 0}
+{"group": "history", "query": "过去60分钟，处理器占用率最大是多少？", "target": ["cpu", "max", "1h"], "style": 1}
+{"group": "history", "query": "CPU使用率的最高值呢？范围取近一小时。", "target": ["cpu", "max", "1h"], "style": 2}
+{"group": "history", "query": "请按过去60分钟的采样计算处理器占用率的最高值，带上样本数。", "target": ["cpu", "max", "1h"], "style": 3}
+{"group": "history", "query": "查询近24小时CPU使用率的最高值", "target": ["cpu", "max", "24h"], "style": 0}
+{"group": "history", "query": "往前推24小时，处理器占用率最大是多少？", "target": ["cpu", "max", "24h"], "style": 1}
+{"group": "history", "query": "CPU使用率的最高值呢？范围取近24小时。", "target": ["cpu", "max", "24h"], "style": 2}
+{"group": "history", "query": "请按往前推24小时的采样计算处理器占用率的最高值，带上样本数。", "target": ["cpu", "max", "24h"], "style": 3}
+{"group": "history", "query": "查询全部历史CPU使用率的最低值", "target": ["cpu", "min", "all"], "style": 0}
+{"group": "history", "query": "从开始记录到现在，处理器占用率最小是多少？", "target": ["cpu", "min", "all"], "style": 1}
+{"group": "history", "query": "CPU使用率的最低值呢？范围取全部历史。", "target": ["cpu", "min", "all"], "style": 2}
+{"group": "history", "query": "请按从开始记录到现在的采样计算处理器占用率的最低值，带上样本数。", "target": ["cpu", "min", "all"], "style": 3}
+{"group": "history", "query": "查询近一小时CPU使用率的最低值", "target": ["cpu", "min", "1h"], "style": 0}
+{"group": "history", "query": "过去60分钟，处理器占用率最小是多少？", "target": ["cpu", "min", "1h"], "style": 1}
+{"group": "history", "query": "CPU使用率的最低值呢？范围取近一小时。", "target": ["cpu", "min", "1h"], "style": 2}
+{"group": "history", "query": "请按过去60分钟的采样计算处理器占用率的最低值，带上样本数。", "target": ["cpu", "min", "1h"], "style": 3}
+{"group": "history", "query": "查询近24小时CPU使用率的最低值", "target": ["cpu", "min", "24h"], "style": 0}
+{"group": "history", "query": "往前推24小时，处理器占用率最小是多少？", "target": ["cpu", "min", "24h"], "style": 1}
+{"group": "history", "query": "CPU使用率的最低值呢？范围取近24小时。", "target": ["cpu", "min", "24h"], "style": 2}
+{"group": "history", "query": "请按往前推24小时的采样计算处理器占用率的最低值，带上样本数。", "target": ["cpu", "min", "24h"], "style": 3}
+{"group": "history", "query": "查询全部历史CPU使用率的平均值", "target": ["cpu", "avg", "all"], "style": 0}
+{"group": "history", "query": "从开始记录到现在，处理器占用率平均是多少？", "target": ["cpu", "avg", "all"], "style": 1}
+{"group": "history", "query": "CPU使用率的平均值呢？范围取全部历史。", "target": ["cpu", "avg", "all"], "style": 2}
+{"group": "history", "query": "请按从开始记录到现在的采样计算处理器占用率的平均值，带上样本数。", "target": ["cpu", "avg", "all"], "style": 3}
+{"group": "history", "query": "查询近一小时CPU使用率的平均值", "target": ["cpu", "avg", "1h"], "style": 0}
+{"group": "history", "query": "过去60分钟，处理器占用率平均是多少？", "target": ["cpu", "avg", "1h"], "style": 1}
+{"group": "history", "query": "CPU使用率的平均值呢？范围取近一小时。", "target": ["cpu", "avg", "1h"], "style": 2}
+{"group": "history", "query": "请按过去60分钟的采样计算处理器占用率的平均值，带上样本数。", "target": ["cpu", "avg", "1h"], "style": 3}
+{"group": "history", "query": "查询近24小时CPU使用率的平均值", "target": ["cpu", "avg", "24h"], "style": 0}
+{"group": "history", "query": "往前推24小时，处理器占用率平均是多少？", "target": ["cpu", "avg", "24h"], "style": 1}
+{"group": "history", "query": "CPU使用率的平均值呢？范围取近24小时。", "target": ["cpu", "avg", "24h"], "style": 2}
+{"group": "history", "query": "请按往前推24小时的采样计算处理器占用率的平均值，带上样本数。", "target": ["cpu", "avg", "24h"], "style": 3}
+{"group": "history", "query": "查询全部历史GPU利用率的最高值", "target": ["gpu", "max", "all"], "style": 0}
+{"group": "history", "query": "从开始记录到现在，显卡负载率最大是多少？", "target": ["gpu", "max", "all"], "style": 1}
+{"group": "history", "query": "GPU利用率的最高值呢？范围取全部历史。", "target": ["gpu", "max", "all"], "style": 2}
+{"group": "history", "query": "请按从开始记录到现在的采样计算显卡负载率的最高值，带上样本数。", "target": ["gpu", "max", "all"], "style": 3}
+{"group": "history", "query": "查询近一小时GPU利用率的最高值", "target": ["gpu", "max", "1h"], "style": 0}
+{"group": "history", "query": "过去60分钟，显卡负载率最大是多少？", "target": ["gpu", "max", "1h"], "style": 1}
+{"group": "history", "query": "GPU利用率的最高值呢？范围取近一小时。", "target": ["gpu", "max", "1h"], "style": 2}
+{"group": "history", "query": "请按过去60分钟的采样计算显卡负载率的最高值，带上样本数。", "target": ["gpu", "max", "1h"], "style": 3}
+{"group": "history", "query": "查询近24小时GPU利用率的最高值", "target": ["gpu", "max", "24h"], "style": 0}
+{"group": "history", "query": "往前推24小时，显卡负载率最大是多少？", "target": ["gpu", "max", "24h"], "style": 1}
+{"group": "history", "query": "GPU利用率的最高值呢？范围取近24小时。", "target": ["gpu", "max", "24h"], "style": 2}
+{"group": "history", "query": "请按往前推24小时的采样计算显卡负载率的最高值，带上样本数。", "target": ["gpu", "max", "24h"], "style": 3}
+{"group": "history", "query": "查询全部历史GPU利用率的最低值", "target": ["gpu", "min", "all"], "style": 0}
+{"group": "history", "query": "从开始记录到现在，显卡负载率最小是多少？", "target": ["gpu", "min", "all"], "style": 1}
+{"group": "history", "query": "GPU利用率的最低值呢？范围取全部历史。", "target": ["gpu", "min", "all"], "style": 2}
+{"group": "history", "query": "请按从开始记录到现在的采样计算显卡负载率的最低值，带上样本数。", "target": ["gpu", "min", "all"], "style": 3}
+{"group": "history", "query": "查询近一小时GPU利用率的最低值", "target": ["gpu", "min", "1h"], "style": 0}
+{"group": "history", "query": "过去60分钟，显卡负载率最小是多少？", "target": ["gpu", "min", "1h"], "style": 1}
+{"group": "history", "query": "GPU利用率的最低值呢？范围取近一小时。", "target": ["gpu", "min", "1h"], "style": 2}
+{"group": "history", "query": "请按过去60分钟的采样计算显卡负载率的最低值，带上样本数。", "target": ["gpu", "min", "1h"], "style": 3}
+{"group": "history", "query": "查询近24小时GPU利用率的最低值", "target": ["gpu", "min", "24h"], "style": 0}
+{"group": "history", "query": "往前推24小时，显卡负载率最小是多少？", "target": ["gpu", "min", "24h"], "style": 1}
+{"group": "history", "query": "GPU利用率的最低值呢？范围取近24小时。", "target": ["gpu", "min", "24h"], "style": 2}
+{"group": "history", "query": "请按往前推24小时的采样计算显卡负载率的最低值，带上样本数。", "target": ["gpu", "min", "24h"], "style": 3}
+{"group": "history", "query": "查询全部历史GPU利用率的平均值", "target": ["gpu", "avg", "all"], "style": 0}
+{"group": "history", "query": "从开始记录到现在，显卡负载率平均是多少？", "target": ["gpu", "avg", "all"], "style": 1}
+{"group": "history", "query": "GPU利用率的平均值呢？范围取全部历史。", "target": ["gpu", "avg", "all"], "style": 2}
+{"group": "history", "query": "请按从开始记录到现在的采样计算显卡负载率的平均值，带上样本数。", "target": ["gpu", "avg", "all"], "style": 3}
+{"group": "history", "query": "查询近一小时GPU利用率的平均值", "target": ["gpu", "avg", "1h"], "style": 0}
+{"group": "history", "query": "过去60分钟，显卡负载率平均是多少？", "target": ["gpu", "avg", "1h"], "style": 1}
+{"group": "history", "query": "GPU利用率的平均值呢？范围取近一小时。", "target": ["gpu", "avg", "1h"], "style": 2}
+{"group": "history", "query": "请按过去60分钟的采样计算显卡负载率的平均值，带上样本数。", "target": ["gpu", "avg", "1h"], "style": 3}
+{"group": "history", "query": "查询近24小时GPU利用率的平均值", "target": ["gpu", "avg", "24h"], "style": 0}
+{"group": "history", "query": "往前推24小时，显卡负载率平均是多少？", "target": ["gpu", "avg", "24h"], "style": 1}
+{"group": "history", "query": "GPU利用率的平均值呢？范围取近24小时。", "target": ["gpu", "avg", "24h"], "style": 2}
+{"group": "history", "query": "请按往前推24小时的采样计算显卡负载率的平均值，带上样本数。", "target": ["gpu", "avg", "24h"], "style": 3}
+{"group": "history", "query": "查询全部历史内存使用率的最高值", "target": ["ram", "max", "all"], "style": 0}
+{"group": "history", "query": "从开始记录到现在，系统RAM占用率最大是多少？", "target": ["ram", "max", "all"], "style": 1}
+{"group": "history", "query": "内存使用率的最高值呢？范围取全部历史。", "target": ["ram", "max", "all"], "style": 2}
+{"group": "history", "query": "请按从开始记录到现在的采样计算系统RAM占用率的最高值，带上样本数。", "target": ["ram", "max", "all"], "style": 3}
+{"group": "history", "query": "查询近一小时内存使用率的最高值", "target": ["ram", "max", "1h"], "style": 0}
+{"group": "history", "query": "过去60分钟，系统RAM占用率最大是多少？", "target": ["ram", "max", "1h"], "style": 1}
+{"group": "history", "query": "内存使用率的最高值呢？范围取近一小时。", "target": ["ram", "max", "1h"], "style": 2}
+{"group": "history", "query": "请按过去60分钟的采样计算系统RAM占用率的最高值，带上样本数。", "target": ["ram", "max", "1h"], "style": 3}
+{"group": "history", "query": "查询近24小时内存使用率的最高值", "target": ["ram", "max", "24h"], "style": 0}
+{"group": "history", "query": "往前推24小时，系统RAM占用率最大是多少？", "target": ["ram", "max", "24h"], "style": 1}
+{"group": "history", "query": "内存使用率的最高值呢？范围取近24小时。", "target": ["ram", "max", "24h"], "style": 2}
+{"group": "history", "query": "请按往前推24小时的采样计算系统RAM占用率的最高值，带上样本数。", "target": ["ram", "max", "24h"], "style": 3}
+{"group": "history", "query": "查询全部历史内存使用率的最低值", "target": ["ram", "min", "all"], "style": 0}
+{"group": "history", "query": "从开始记录到现在，系统RAM占用率最小是多少？", "target": ["ram", "min", "all"], "style": 1}
+{"group": "history", "query": "内存使用率的最低值呢？范围取全部历史。", "target": ["ram", "min", "all"], "style": 2}
+{"group": "history", "query": "请按从开始记录到现在的采样计算系统RAM占用率的最低值，带上样本数。", "target": ["ram", "min", "all"], "style": 3}
+{"group": "history", "query": "查询近一小时内存使用率的最低值", "target": ["ram", "min", "1h"], "style": 0}
+{"group": "history", "query": "过去60分钟，系统RAM占用率最小是多少？", "target": ["ram", "min", "1h"], "style": 1}
+{"group": "history", "query": "内存使用率的最低值呢？范围取近一小时。", "target": ["ram", "min", "1h"], "style": 2}
+{"group": "history", "query": "请按过去60分钟的采样计算系统RAM占用率的最低值，带上样本数。", "target": ["ram", "min", "1h"], "style": 3}
+{"group": "history", "query": "查询近24小时内存使用率的最低值", "target": ["ram", "min", "24h"], "style": 0}
+{"group": "history", "query": "往前推24小时，系统RAM占用率最小是多少？", "target": ["ram", "min", "24h"], "style": 1}
+{"group": "history", "query": "内存使用率的最低值呢？范围取近24小时。", "target": ["ram", "min", "24h"], "style": 2}
+{"group": "history", "query": "请按往前推24小时的采样计算系统RAM占用率的最低值，带上样本数。", "target": ["ram", "min", "24h"], "style": 3}
+{"group": "history", "query": "查询全部历史内存使用率的平均值", "target": ["ram", "avg", "all"], "style": 0}
+{"group": "history", "query": "从开始记录到现在，系统RAM占用率平均是多少？", "target": ["ram", "avg", "all"], "style": 1}
+{"group": "history", "query": "内存使用率的平均值呢？范围取全部历史。", "target": ["ram", "avg", "all"], "style": 2}
+{"group": "history", "query": "请按从开始记录到现在的采样计算系统RAM占用率的平均值，带上样本数。", "target": ["ram", "avg", "all"], "style": 3}
+{"group": "history", "query": "查询近一小时内存使用率的平均值", "target": ["ram", "avg", "1h"], "style": 0}
+{"group": "history", "query": "过去60分钟，系统RAM占用率平均是多少？", "target": ["ram", "avg", "1h"], "style": 1}
+{"group": "history", "query": "内存使用率的平均值呢？范围取近一小时。", "target": ["ram", "avg", "1h"], "style": 2}
+{"group": "history", "query": "请按过去60分钟的采样计算系统RAM占用率的平均值，带上样本数。", "target": ["ram", "avg", "1h"], "style": 3}
+{"group": "history", "query": "查询近24小时内存使用率的平均值", "target": ["ram", "avg", "24h"], "style": 0}
+{"group": "history", "query": "往前推24小时，系统RAM占用率平均是多少？", "target": ["ram", "avg", "24h"], "style": 1}
+{"group": "history", "query": "内存使用率的平均值呢？范围取近24小时。", "target": ["ram", "avg", "24h"], "style": 2}
+{"group": "history", "query": "请按往前推24小时的采样计算系统RAM占用率的平均值，带上样本数。", "target": ["ram", "avg", "24h"], "style": 3}
+{"group": "history", "query": "查询全部历史GPU温度的最高值", "target": ["gpu_temp", "max", "all"], "style": 0}
+{"group": "history", "query": "从开始记录到现在，显卡温度最大是多少？", "target": ["gpu_temp", "max", "all"], "style": 1}
+{"group": "history", "query": "GPU温度的最高值呢？范围取全部历史。", "target": ["gpu_temp", "max", "all"], "style": 2}
+{"group": "history", "query": "请按从开始记录到现在的采样计算显卡温度的最高值，带上样本数。", "target": ["gpu_temp", "max", "all"], "style": 3}
+{"group": "history", "query": "查询近一小时GPU温度的最高值", "target": ["gpu_temp", "max", "1h"], "style": 0}
+{"group": "history", "query": "过去60分钟，显卡温度最大是多少？", "target": ["gpu_temp", "max", "1h"], "style": 1}
+{"group": "history", "query": "GPU温度的最高值呢？范围取近一小时。", "target": ["gpu_temp", "max", "1h"], "style": 2}
+{"group": "history", "query": "请按过去60分钟的采样计算显卡温度的最高值，带上样本数。", "target": ["gpu_temp", "max", "1h"], "style": 3}
+{"group": "history", "query": "查询近24小时GPU温度的最高值", "target": ["gpu_temp", "max", "24h"], "style": 0}
+{"group": "history", "query": "往前推24小时，显卡温度最大是多少？", "target": ["gpu_temp", "max", "24h"], "style": 1}
+{"group": "history", "query": "GPU温度的最高值呢？范围取近24小时。", "target": ["gpu_temp", "max", "24h"], "style": 2}
+{"group": "history", "query": "请按往前推24小时的采样计算显卡温度的最高值，带上样本数。", "target": ["gpu_temp", "max", "24h"], "style": 3}
+{"group": "history", "query": "查询全部历史GPU温度的最低值", "target": ["gpu_temp", "min", "all"], "style": 0}
+{"group": "history", "query": "从开始记录到现在，显卡温度最小是多少？", "target": ["gpu_temp", "min", "all"], "style": 1}
+{"group": "history", "query": "GPU温度的最低值呢？范围取全部历史。", "target": ["gpu_temp", "min", "all"], "style": 2}
+{"group": "history", "query": "请按从开始记录到现在的采样计算显卡温度的最低值，带上样本数。", "target": ["gpu_temp", "min", "all"], "style": 3}
+{"group": "history", "query": "查询近一小时GPU温度的最低值", "target": ["gpu_temp", "min", "1h"], "style": 0}
+{"group": "history", "query": "过去60分钟，显卡温度最小是多少？", "target": ["gpu_temp", "min", "1h"], "style": 1}
+{"group": "history", "query": "GPU温度的最低值呢？范围取近一小时。", "target": ["gpu_temp", "min", "1h"], "style": 2}
+{"group": "history", "query": "请按过去60分钟的采样计算显卡温度的最低值，带上样本数。", "target": ["gpu_temp", "min", "1h"], "style": 3}
+{"group": "history", "query": "查询近24小时GPU温度的最低值", "target": ["gpu_temp", "min", "24h"], "style": 0}
+{"group": "history", "query": "往前推24小时，显卡温度最小是多少？", "target": ["gpu_temp", "min", "24h"], "style": 1}
+{"group": "history", "query": "GPU温度的最低值呢？范围取近24小时。", "target": ["gpu_temp", "min", "24h"], "style": 2}
+{"group": "history", "query": "请按往前推24小时的采样计算显卡温度的最低值，带上样本数。", "target": ["gpu_temp", "min", "24h"], "style": 3}
+{"group": "history", "query": "查询全部历史GPU温度的平均值", "target": ["gpu_temp", "avg", "all"], "style": 0}
+{"group": "history", "query": "从开始记录到现在，显卡温度平均是多少？", "target": ["gpu_temp", "avg", "all"], "style": 1}
+{"group": "history", "query": "GPU温度的平均值呢？范围取全部历史。", "target": ["gpu_temp", "avg", "all"], "style": 2}
+{"group": "history", "query": "请按从开始记录到现在的采样计算显卡温度的平均值，带上样本数。", "target": ["gpu_temp", "avg", "all"], "style": 3}
+{"group": "history", "query": "查询近一小时GPU温度的平均值", "target": ["gpu_temp", "avg", "1h"], "style": 0}
+{"group": "history", "query": "过去60分钟，显卡温度平均是多少？", "target": ["gpu_temp", "avg", "1h"], "style": 1}
+{"group": "history", "query": "GPU温度的平均值呢？范围取近一小时。", "target": ["gpu_temp", "avg", "1h"], "style": 2}
+{"group": "history", "query": "请按过去60分钟的采样计算显卡温度的平均值，带上样本数。", "target": ["gpu_temp", "avg", "1h"], "style": 3}
+{"group": "history", "query": "查询近24小时GPU温度的平均值", "target": ["gpu_temp", "avg", "24h"], "style": 0}
+{"group": "history", "query": "往前推24小时，显卡温度平均是多少？", "target": ["gpu_temp", "avg", "24h"], "style": 1}
+{"group": "history", "query": "GPU温度的平均值呢？范围取近24小时。", "target": ["gpu_temp", "avg", "24h"], "style": 2}
+{"group": "history", "query": "请按往前推24小时的采样计算显卡温度的平均值，带上样本数。", "target": ["gpu_temp", "avg", "24h"], "style": 3}
+{"group": "live", "query": "现在CPU忙吗", "target": "get_cpu_status"}
+{"group": "live", "query": "当前处理器占用多少", "target": "get_cpu_status"}
+{"group": "live", "query": "最新CPU使用率", "target": "get_cpu_status"}
+{"group": "live", "query": "现在显存剩多少", "target": "get_gpu_status"}
+{"group": "live", "query": "显卡现在几度", "target": "get_gpu_status"}
+{"group": "live", "query": "GPU当前功耗", "target": "get_gpu_status"}
+{"group": "live", "query": "还剩多少系统内存", "target": "get_memory_status"}
+{"group": "live", "query": "当前RAM使用率", "target": "get_memory_status"}
+{"group": "live", "query": "内存总量多少", "target": "get_memory_status"}
+{"group": "live", "query": "采集了多少条记录", "target": "get_database_status"}
+{"group": "live", "query": "数据库占多少空间", "target": "get_database_status"}
+{"group": "live", "query": "最近一次写库是什么时候", "target": "get_database_status"}
+{"group": "general", "query": "你好", "target": null}
+{"group": "general", "query": "什么是CPU", "target": null}
+{"group": "general", "query": "什么叫平均值", "target": null}
+{"group": "general", "query": "显存和内存有什么区别", "target": null}
+{"group": "general", "query": "解释一下GPU", "target": null}
+{"group": "general", "query": "什么是数据库", "target": null}
+{"group": "general", "query": "介绍一下SQL", "target": null}
+{"group": "general", "query": "功耗的单位是什么", "target": null}
+{"group": "general", "query": "什么叫采样", "target": null}
+{"group": "general", "query": "内存有什么用", "target": null}
+{"group": "general", "query": "什么是峰值", "target": null}
+{"group": "general", "query": "什么是温度传感器", "target": null}
+{"group": "unsupported", "query": "昨天CPU最高多少", "target": null}
+{"group": "unsupported", "query": "上周显卡温度最低值", "target": null}
+{"group": "unsupported", "query": "前天RAM平均占用", "target": null}
+{"group": "unsupported", "query": "最近十分钟CPU平均占用", "target": null}
+{"group": "unsupported", "query": "最近三小时显卡最高温", "target": null}
+{"group": "unsupported", "query": "昨天GPU平均利用率", "target": null}
+{"group": "unsupported", "query": "上个月内存峰值", "target": null}
+{"group": "unsupported", "query": "过去五分钟内存最低占用率", "target": null}
+{"group": "unsupported", "query": "上周CPU平均使用率", "target": null}
+{"group": "unsupported", "query": "最近七天GPU负载峰值", "target": null}
+{"group": "unsupported", "query": "最近半年显卡最低温", "target": null}
+{"group": "unsupported", "query": "上个月GPU利用率最低值", "target": null}
